@@ -1,0 +1,16 @@
+wing_design,angle_deg,airspeed_mps,lift_n,drag_n,status
+Rectangular,0,20,3.2,0.9,ok
+Rectangular,4,20,7.4,1.2,ok
+Rectangular,8,20,11.8,1.8,ok
+Rectangular,12,20,15.3,2.7,ok
+Rectangular,16,20,16.2,4.1,ok
+Tapered,0,20,3,0.85,ok
+Tapered,4,20,7.1,1.1,ok
+Tapered,8,20,,,not_converged
+Tapered,12,20,15,2.55,ok
+Tapered,16,20,16,3.95,ok
+Elliptical,0,20,3.1,0.88,ok
+Elliptical,4,20,7.3,1.13,ok
+Elliptical,8,20,11.7,1.66,ok
+Elliptical,12,20,15.2,2.58,ok
+Elliptical,16,20,15.8,4.05,ok

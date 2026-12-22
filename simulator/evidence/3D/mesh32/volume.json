@@ -1,0 +1,10 @@
+{
+  "name": "Blunt",
+  "cells": 32,
+  "span": 2.0,
+  "until": 48,
+  "reference_Re": 600,
+  "collision": "regularized",
+  "status": "complete",
+  "seconds": 44.10899999999674
+}

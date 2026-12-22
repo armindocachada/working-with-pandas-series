@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1423"><title>Inside the wind tunnel · Python &amp; pandas</title>
+<meta name="description" content="Explore a simulated wake, compare ice profiles and trace a reading back to Python. Interactive companion to the pilot and six pandas notebooks.">
+<link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="lab.js"></script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#tunnel"><svg viewBox="0 0 45 32" width="44" height="32" aria-hidden="true"><path fill="none" stroke="#58ddfa" stroke-width="2" d="M1 11C7 11 9 2 21 3L43 8M1 20Q11 29 21 27L43 22"/><path fill="#ffd249" d="M5 17C3 -1 38 15 44 16C34 16 8 24 5 17"/></svg>Python &amp; pandas</a>
+<nav><a href="#tunnel">Experiments</a><a href="#notebooks">Notebooks</a></nav>
+<a class="github" href="https://github.com/armindocachada/working-with-pandas-series">GitHub ↗</a>
+</div></header>
+<main>
+<section id="tunnel">
+<div class="intro"><div><div class="eyebrow">DATA SCIENCE &nbsp; / &nbsp; PILOT</div><h1>Inside the <em>wind tunnel</em></h1></div>
+<a class="download" href="https://github.com/armindocachada/working-with-pandas-series/archive/refs/heads/main.zip"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2V16M6 10L12 16L18 10M3 16V21H21V16"/></svg> Download files</a></div>
+<div class="lab">
+<div class="stage">
+<div id="viewer"></div>
+<div id="details"></div>
+</div>
+<aside><div class="rail"><h2>Pilot guide</h2><span id="count"></span></div>
+<div class="meter"><div></div></div>
+<div id="chapters"></div>
+<div class="railfoot"><span>Times refer to the full episode.</span><button id="reset">Reset progress</button></div>
+</aside>
+</div>
+</section>
+<section id="notebooks">
+<div class="eyebrow">THE SERIES &nbsp; / &nbsp; 01 – 06</div>
+<h2>Explore the <em>notebooks</em></h2>
+<p>Choose a question, try a quick check, then open the notebook. The exercises use synthetic practice data.</p>
+<div class="lab books"><div id="booklist"></div><div id="exercise"></div></div>
+<details><summary>How do I run the notebooks?</summary>
+<p>Download and unzip the files. From the extracted folder, run these commands in a Python environment. Open the wake or course folder in JupyterLab. Keep the CSV files alongside the notebooks.</p>
+<pre>python -m pip install -r requirements.txt
+python -m jupyter lab</pre><p>The online option starts a temporary Binder session. It may take a few minutes. Save a copy before you close it. The data exercises run without a GPU. New flow calculations need a compatible NVIDIA GPU and the <a href="https://github.com/armindocachada/working-with-pandas-series/tree/main/simulator">simulator setup</a>.</p></details>
+</section>
+<footer>Python &amp; pandas <span>Educational simulations • No aircraft performance claims</span><a href="https://github.com/armindocachada/working-with-pandas-series/tree/archive-2021">2021 archive ↗</a></footer>
+</main></body></html>

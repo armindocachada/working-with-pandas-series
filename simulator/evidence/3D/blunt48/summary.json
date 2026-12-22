@@ -1,0 +1,11 @@
+{
+  "profile": "blunt",
+  "cells_per_chord": 48,
+  "min_v": -0.3791,
+  "max_v": 0.37985,
+  "std_last_8": 0.2669825386815397,
+  "frequency_per_travel_time": 0.50567,
+  "peak_mach": 0.1366006,
+  "flux_mismatch_pct": 0.22212664286295203,
+  "seconds": 211.23399999999674
+}

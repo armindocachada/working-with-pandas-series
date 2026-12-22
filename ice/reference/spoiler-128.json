@@ -1,0 +1,10 @@
+{
+  "name": "spoiler",
+  "cells": 128,
+  "record_from": 23,
+  "until": 31,
+  "reference_Re": 600,
+  "inlet_speed_lattice": 0.064,
+  "units": "original chord and inlet speed",
+  "status": "complete"
+}

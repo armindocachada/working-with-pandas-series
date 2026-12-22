@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.exe
+*.exp
+*.lib
+*.bin
+*.blend
+*.blend1
+*.log
+simulator/runs/
+simulator/volumes/
+ice/runs/
+course/results/
+course/rebuilt_data/
+

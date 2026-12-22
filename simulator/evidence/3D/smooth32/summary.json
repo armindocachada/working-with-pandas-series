@@ -1,0 +1,11 @@
+{
+  "profile": "smooth",
+  "cells_per_chord": 32,
+  "min_v": -2.5e-05,
+  "max_v": 2.5e-05,
+  "std_last_8": 1.8770171441345442e-05,
+  "frequency_per_travel_time": null,
+  "peak_mach": 0.1397093,
+  "flux_mismatch_pct": 0.18685758113863304,
+  "seconds": 44.0
+}

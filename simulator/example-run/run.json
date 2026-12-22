@@ -1,0 +1,37 @@
+{
+  "name": "Blunt wing.001",
+  "mode": "D3",
+  "cells": 32,
+  "re": 600,
+  "until": 48,
+  "mask": "body.bin",
+  "origin": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "chord": 1.0,
+  "span": 2.0,
+  "csv": true,
+  "smoke": true,
+  "vectors": true,
+  "probe": [
+    1.25,
+    0.0
+  ],
+  "solid_cells": 7296,
+  "total_cells": 3670016,
+  "solver": "volume19.exe",
+  "args": [
+    "32",
+    "48",
+    "body.bin",
+    "600"
+  ],
+  "status": "complete",
+  "axes": "x downstream, y up, z span",
+  "inlet_lattice": 0.064,
+  "solver_seconds": 46.77,
+  "detail": "Complete. See the replay scene.",
+  "seconds": 62.52
+}

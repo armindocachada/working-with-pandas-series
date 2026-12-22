@@ -1,0 +1,91 @@
+@font-face{font-family:Geist;src:url(assets/Geist-Variable.woff2);font-display:swap}
+:root{color-scheme:dark;--bg:#0a1220;--panel:#111e31;--border:#273850;--muted:#a5b7cf;--gold:#ffd35c;--blue:#67ddfa;--ink:#f3f6fc}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 Geist,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 38% 0,#142b45,transparent 48rem),var(--bg)}
+a{color:var(--blue);text-decoration:none}
+button,input,select{font:inherit;cursor:pointer;accent-color:var(--gold)}
+button,select,.download,.cta{border:1px solid var(--border);background:#172840;color:inherit;border-radius:8px;padding:9px 15px;font-weight:580}
+button:hover,select:hover,a:hover{filter:brightness(1.18);color:white}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.bar,main{width:min(1360px,92%);margin:auto}
+header{border-bottom:1px solid var(--border);background:#0b1424e8}
+.bar,nav,.brand,.download,.intro,.rail,.railfoot,.ctrl,.links,footer,.answer,.switch,.controls{display:flex;align-items:center;gap:16px}
+.bar{height:72px;gap:55px}
+.bar a{color:#b5c6dc;font-size:15px;font-weight:550}
+.bar .brand{color:var(--ink);font-size:21px;letter-spacing:-.7px;font-weight:720;gap:11px}
+nav{gap:32px;height:100%}
+nav a{display:grid;align-items:center;height:100%;border-bottom:3px solid transparent}
+.bar .current{color:var(--gold);border-color:var(--gold)}
+.github{margin-left:auto}
+.intro,.rail,.railfoot,footer{justify-content:space-between}
+.intro{margin-bottom:26px}
+section{padding:42px 0 60px;scroll-margin:20px}
+.eyebrow,.tag,time,.info,#count,.metric,.step{font:600 12px/1.4 'SFMono-Regular',Consolas,monospace;letter-spacing:1.4px;color:var(--gold)}
+h1,h2,h3,p{margin:0}
+h1,#notebooks>h2{font:normal clamp(42px,4.8vw,75px)/1.1 Georgia,serif;letter-spacing:-.045em;margin-top:8px}
+em{color:var(--gold)}
+.download{font-size:15px;gap:9px;color:#0b1423;background:var(--gold);padding:12px 18px;border:none}
+.download:hover{color:#121721}
+.lab{display:grid;grid-template-columns:minmax(0,2.24fr) minmax(320px,1fr);align-items:start;gap:24px}
+.stage,aside,#exercise,#booklist,details{border:1px solid var(--border);background:var(--panel);border-radius:16px;overflow:hidden}
+#viewer{background:#071322;position:relative}
+video{display:block;width:100%;aspect-ratio:16/9}
+.tag{position:absolute;top:17px;left:18px;background:#081321dd;color:var(--blue);padding:6px 10px;border-radius:6px;border:1px solid #8edfff36;letter-spacing:1px;pointer-events:none}
+.ctrl{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,#020a15eb);padding:35px 22px 16px;gap:12px}
+.ctrl button{background:transparent;border:none;padding:3px;display:grid;place-items:center;min-width:32px;min-height:36px}
+.ctrl input,.controls input{min-width:45px;flex:1}
+.ctrl span{font:14px Consolas,monospace}
+input[type=range]{height:6px}
+#details,.pane,#exercise{padding:clamp(20px,2.1vw,32px)}
+#details{border-top:1px solid var(--border)}
+h2{font-size:21px;letter-spacing:-.5px}
+h3{font-size:clamp(22px,2vw,30px);letter-spacing:-.8px;line-height:1.25}
+p{color:#b7c8dd;margin-top:10px;max-width:78ch}
+.links,.controls,.switch{flex-wrap:wrap;margin-top:19px;gap:10px}
+.links a,.links button,.switch button,.controls{font-size:14px}
+.links a{padding:8px;font-weight:600}
+.links a:first-child:not(.cta){padding-left:0}
+.links .cta{background:var(--gold);color:#121b2b;padding:10px 16px}
+.links button{margin-left:auto}
+[aria-pressed=true],.active{color:var(--blue);border-color:#337b93;background:#153a50}
+.rail{padding:23px 22px 13px}
+#count{color:var(--muted);letter-spacing:0}
+.meter{height:4px;margin:0 22px 16px;background:var(--border);border-radius:8px}
+.meter div{height:100%;background:var(--gold);border-radius:8px}
+.chapter,.lesson{display:flex;gap:13px;align-items:center;text-align:left;width:100%;border-radius:0;background:transparent;border:0;border-left:3px solid transparent;padding:15px 18px;border-top:1px solid #22344c}
+.chapter:hover,.lesson:hover{background:#1b2a41}
+.chapter.selected,.lesson.selected{background:linear-gradient(90deg,#243a50,#1a2c43);border-left-color:var(--gold)}
+.chapter span,.lesson span{display:block}
+.chapter b,.lesson b{font-weight:620;font-size:16px}
+.chapter small,.lesson small{font-size:13px;color:var(--muted);font-weight:420;display:block;margin-top:3px}
+.chapter svg{color:#8fc1db;width:28px;flex:none}
+.selected svg,.selected b{color:var(--gold)}
+time{letter-spacing:0;color:var(--muted);margin-left:auto;font-size:13px}
+.done time{color:#68e4b3}
+.railfoot{padding:18px 20px;border-top:1px solid var(--border);color:var(--muted);font-size:12px;gap:5px}
+.railfoot button{padding:0;color:var(--blue);font-size:12px;background:none;border:none}
+.pane{background:radial-gradient(ellipse at center,#102b45,transparent),radial-gradient(#244057 1px,transparent 1px);background-size:auto,20px 20px;min-height:380px}
+.pane svg{display:block;width:100%;height:auto;margin-top:10px}
+.pane .eyebrow{color:var(--blue)}
+.metric{margin-top:18px;font-size:15px;letter-spacing:0}
+.controls input{max-width:100%}
+pre{border:1px solid #2a4158;border-radius:7px;padding:14px;background:#060e1c;color:#80e2fa;overflow:auto;font-size:14px;white-space:pre-wrap}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:left}
+td,th{padding:8px 10px;border-bottom:1px solid var(--border);white-space:nowrap}
+th{color:var(--blue)}
+.warn{color:var(--gold);background:#342f23}
+.scroll{overflow:auto;max-height:280px;margin-top:20px;background:#0b1526}
+#notebooks,footer{border-top:1px solid var(--border)}
+#notebooks>h2{font-size:clamp(36px,4vw,56px)}
+.books{grid-template-columns: minmax(310px,.82fr) minmax(0,1.3fr);margin:28px 0 18px}
+.step{font-size:17px}
+#exercise h3{margin:18px 0}
+.answer{width:100%;margin-top:9px;text-align:left;font-weight:450}
+.correct{background:#153c33;color:#78efb8;border-color:#2c9269}
+.wrong{background:#3e2d22;color:#ffc990}
+#feedback{font-size:15px}
+details{padding:18px 24px}
+summary{cursor:pointer}
+footer{padding:22px 0 32px;color:var(--muted);font-size:14px}
+@media(max-width:1000px){.lab{grid-template-columns:minmax(0,1fr)}#chapters{display:grid;grid-template-columns:1fr 1fr}.chapter{padding:12px}.bar{gap:28px}aside{order:-1}#chapters{display:flex;overflow:auto}.chapter{width:auto;flex:none;border-left:0;border-bottom:3px solid transparent;padding:13px}.chapter.selected{border-bottom-color:var(--gold)}.chapter small,.chapter svg,.railfoot span{display:none}.rail{padding:12px 16px}.rail h2{font-size:16px}.railfoot{padding:10px 16px}.meter{margin:0 16px 6px}.intro{margin-bottom:16px}section{padding:26px 0}.lab{gap:14px}.pane{min-height:0}}
+@media(max-width:680px){.bar{height:auto;gap:0;flex-wrap:wrap;padding-top:14px}.bar .brand{font-size:18px}nav{order:3;width:100%;height:46px}nav a{font-size:14px}.intro{display:block}h1{font-size:clamp(32px,9vw,45px)}.download{display:inline-flex;font-size:13px;padding:7px 11px;margin-top:16px}.chapter b{font-size:14px}.ctrl{padding:20px 8px 5px;gap:6px}.ctrl span{font-size:11px}.tag{top:7px;left:9px;font-size:10px;padding:3px 6px}.links button{margin-left:0}.switch button{padding:7px 10px}.books{display:flex;flex-direction:column}.books>div{width:100%}.lesson{padding:10px 16px}.lesson small{display:none}footer{flex-wrap:wrap;font-size:12px}.pane{padding:16px}p{font-size:15px}#exercise{scroll-margin:10px}}
