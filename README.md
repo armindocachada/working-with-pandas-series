@@ -4,6 +4,8 @@ Explore data science with Python and pandas by following an experiment from a wi
 
 [Open the interactive companion](https://armindocachada.github.io/working-with-pandas-series/) to switch test profiles, inspect the solver grid, filter the starter CSV, and align the two wake signals. It works in your browser.
 
+[Watch the series opener on YouTube](https://youtu.be/RxP5jjQ9Gtw).
+
 ## Start with a notebook
 
 | Episode | Notebook |

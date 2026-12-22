@@ -27,6 +27,12 @@ em{color:var(--gold)}
 .download{font-size:15px;gap:9px;color:#0b1423;background:var(--gold);padding:12px 18px;border:none}
 .download:hover{color:#121721}
 .lab{display:grid;grid-template-columns:minmax(0,2.24fr) minmax(320px,1fr);align-items:start;gap:24px}
+.watch-panel{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;margin-bottom:28px;overflow:hidden;border:1px solid var(--border);border-radius:16px;background:var(--panel)}
+.watch-panel iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#071322}
+.watch-copy{padding:clamp(20px,3vw,40px)}
+.watch-copy h2{font-size:clamp(23px,2.5vw,36px);line-height:1.15;margin-top:8px}
+.watch-copy .cta{display:inline-block;margin-top:16px}
+@media(max-width:760px){.watch-panel{grid-template-columns:minmax(0,1fr)}}
 .stage,aside,#exercise,#booklist,details{border:1px solid var(--border);background:var(--panel);border-radius:16px;overflow:hidden}
 #viewer{background:#071322;position:relative}
 video{display:block;width:100%;aspect-ratio:16/9}
